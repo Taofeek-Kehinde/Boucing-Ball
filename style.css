@@ -1,0 +1,86 @@
+/* clip-path: circle(50% at 0 0); */
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    font-size: 20px;
+    
+ }
+
+
+ body {
+   /* overflow: hidden; */
+    background-color: #efefef;
+ }
+
+ #container {
+     animation: jump 5s linear infinite;
+    width: 150px;
+    height: 150px;
+    margin-left: 700px;
+    clip-path: circle(50%);
+    margin-top: 200px;
+    background-color: blue;
+    /* border-radius: 50%; */
+ }
+
+ .wrapper {
+  animation: jump 5s linear infinite;
+  background-color: black;
+  height: 150px;
+  width: 50px;
+ }
+
+ .left_side_bar {
+    animation: jump 5s linear infinite;
+    margin-left: 95px;
+    background-color: red;
+    height: 150px;
+    width: 60px;
+ }
+
+ @keyframes jump {
+    50% {margin-top: -50px;}
+    70%{margin-left: -50px;}
+    80%{margin-right: -200px;}
+    100%{margin-bottom: -100px;}
+ }
+
+
+
+ #sec_container {
+    animation: ball 5s linear infinite;
+    width: 150px;
+    height: 150px;
+    margin-left: 500px;
+    clip-path: circle(50%);
+    margin-top: 100px;
+    background-color: black;
+    
+ }
+
+ .sec_wrapper {
+    animation: ball 5s linear infinite;
+    background-color: blue;
+    height: 150px;
+    width: 50px; 
+
+ }
+
+ .right_side_bar {
+    animation: ball 5s linear infinite;
+    margin-left: 95px;
+    background-color: white;
+    height: 150px;
+    width: 60px;
+ }
+
+ @keyframes ball {
+    50%{margin-left: 30px;}
+    70%{margin-right: 40px;}
+    80%{margin-top: 90px;}
+    100%{margin-bottom: 100px;}
+ }
+
